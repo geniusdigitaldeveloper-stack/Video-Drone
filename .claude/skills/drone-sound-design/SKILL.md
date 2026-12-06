@@ -39,4 +39,4 @@ ffmpeg -i mixed.mp4 -af "loudnorm=I=-14:TP=-1.5:LRA=11" -c:v copy -c:a aac -b:a 
 ```
 Semak: `ffmpeg -i final_audio.mp4 -af ebur128 -f null - 2>&1 | tail -12`
 
-Kalau video ada suara user bercakap, subtitle wajib ikut skill `video-subtitle-style`.
+Kalau video ada suara user bercakap, subtitle wajib ikut gaya subtitle tetap dalam `CLAUDE.md`.

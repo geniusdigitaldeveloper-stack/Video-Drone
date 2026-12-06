@@ -27,14 +27,14 @@ Safe zone: jauhkan teks dari 220 px bawah dan 150 px atas (UI aplikasi). Had tem
 ```bash
 ffmpeg -ss 00:00:12 -i youtube_4k.mp4 -frames:v 1 -q:v 2 thumb.jpg
 ```
-Tambah tajuk guna skill `video-thumbnail-title`.
+Tambah tajuk pendek (3-5 perkataan), teks besar kontras tinggi, pilih bingkai paling dramatik.
 
 ## Semakan akhir
 - [ ] Horizon lurus, tiada sentakan/jello ketara
 - [ ] Warna konsisten antara klip, langit tiada banding
 - [ ] Hook dalam 3 s pertama, tiada bingkai hitam di awal/akhir
 - [ ] Audio -14 LUFS, true peak di bawah -1 dB, tiada bunyi propeller
-- [ ] Subtitle (jika ada suara) ikut `video-subtitle-style`, dalam safe zone
+- [ ] Subtitle (jika ada suara) ikut gaya subtitle tetap dalam `CLAUDE.md`, dalam safe zone
 - [ ] Resolusi/fps/aspek betul (`ffprobe` fail eksport)
 - [ ] Lesen muzik & stok dicatat dalam `sources.txt`
 - [ ] Tonton penuh sekali di telefon sebelum muat naik

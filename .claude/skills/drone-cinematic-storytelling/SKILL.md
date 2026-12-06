@@ -40,4 +40,4 @@ Cut pada beat kuat, peralihan besar pada drop, speed ramp bermula sebelum drop d
 | Wedding | 2-4 min | Lokasi pagi → persiapan (wide) → majlis dari atas → pasangan (orbit perlahan) → sunset dronie |
 | Malam/bandar | 20-45 s | Blue hour reveal → hyperlapse lalu lintas → orbit menara → pull-back skyline |
 
-Gunakan skill `video-hook-library` untuk teks hook dan `video-storyboard`/`shot-list` untuk perancangan rakaman.
+Hook teks: soalan/kejutan pendek (contoh "Tempat ni ada kat Malaysia?"), maksimum 6 perkataan, muncul dalam 0.5 s pertama.

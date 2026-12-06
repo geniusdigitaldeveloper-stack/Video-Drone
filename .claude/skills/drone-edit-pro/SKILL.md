@@ -27,7 +27,7 @@ Langkah 2 sebelum 3: stabilkan dahulu supaya crop/zoom tidak ubah gred. Denoise 
 3. Tempoh sasaran (contoh 30 s, 60 s, 3 min)?
 4. Footage: model drone, resolusi/fps, profil warna? (Kalau tak tahu, jalankan `ffprobe` dalam `drone-footage-prep`.)
 5. Alat: ffmpeg sahaja (automatik), DaVinci Resolve (percuma), atau CapCut?
-6. Ada suara/voiceover? Kalau ada, subtitle ikut skill `video-subtitle-style`.
+6. Ada suara/voiceover? Kalau ada, subtitle ikut gaya subtitle tetap dalam `CLAUDE.md`.
 
 ## Alat percuma (tiada default, pilih ikut tugas)
 - **ffmpeg / ffprobe**: automasi, batch, proxy, stabil, LUT, loudness, eksport. Boleh dijalankan terus oleh Claude.

@@ -13,4 +13,4 @@ Skill Claude Code untuk edit video drone gaya editor pro, semuanya guna alat per
 | 7 | `drone-sound-design` | Buang bunyi propeller, muzik, bunyi latar, SFX, -14 LUFS | ffmpeg, YouTube Audio Library |
 | 8 | `drone-export-delivery` | Eksport YouTube 4K dan Reels/TikTok 9:16, semakan akhir | ffmpeg |
 
-Skill ada dalam `.claude/skills/drone-*/SKILL.md`. Repo ini juga membawa set skill Pekaya yang dikongsi (indeks: `.claude/skills/INDEX.md`).
+Skill ada dalam `.claude/skills/drone-*/SKILL.md`.
